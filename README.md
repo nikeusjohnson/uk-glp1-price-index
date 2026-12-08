@@ -18,8 +18,6 @@ Each row gives the lowest and highest total checkout price for one dose, and the
 - Wegovy pill: [Ogovy](https://ogovy.co.uk/)
 - Foundayo: [Dayo](https://dayo.co.uk/)
 
-Method: [How Monj pricing works](https://monj.co.uk/how-pricing-works/)
-
 ## Citation
 
 - Johnson, N. (2026). UK Private Mounjaro Total Checkout Price Summary Across 86 GPhC-Registered Pharmacies, December 2026. Zenodo. https://doi.org/10.5281/zenodo.24765231
